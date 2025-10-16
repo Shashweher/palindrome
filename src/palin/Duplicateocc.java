@@ -5,7 +5,7 @@ import java.util.Map;
 
 public class Duplicateocc {
 	public static void main(String [] args) {
-String st="PPMFFG";
+String st="I a non-dastrogi";
 int count=0;
  String result="";
 Map<Character,Integer> hm =new HashMap<>();
